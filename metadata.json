@@ -1,0 +1,6 @@
+{
+  "name": "Yogel",
+  "description": "AI-powered Chat, Voice & Video Calls, Social Feed & Yogel Vault 1TB Cloud Drive with Yogel Plus AI Assistant",
+  "requestFramePermissions": ["camera", "microphone"],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

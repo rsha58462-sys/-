@@ -1,0 +1,22 @@
+{
+  "short_name": "Yogel",
+  "name": "Yogel Messenger - Chat, Calls, AI & 1TB Vault",
+  "icons": [
+    {
+      "src": "https://images.unsplash.com/photo-1618005182384-a83a8bd57fbe?auto=format&fit=crop&w=192&h=192&q=80",
+      "type": "image/png",
+      "sizes": "192x192"
+    },
+    {
+      "src": "https://images.unsplash.com/photo-1618005182384-a83a8bd57fbe?auto=format&fit=crop&w=512&h=512&q=80",
+      "type": "image/png",
+      "sizes": "512x512"
+    }
+  ],
+  "start_url": "/",
+  "background_color": "#0D0D0D",
+  "theme_color": "#0D0D0D",
+  "display": "standalone",
+  "orientation": "portrait",
+  "description": "Yogel Messenger Android & iOS Official App - Encrypted Chat, WebRTC Video Calls, Yogel Plus AI Assistant & 1TB Cloud Vault Drive."
+}
